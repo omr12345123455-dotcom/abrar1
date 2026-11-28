@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أبرار.. يا قلبي 🤍</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <main class="card" id="mainCard">
+    <!-- المحطة 1: البداية -->
+    <section class="step active" id="step1">
+      <div class="badge">رسالة خاصة لكِ</div>
+      <h1>أبرار يا قلبي 🤍</h1>
+      <p class="intro-text">
+        أدري ممكن أكون زعّلتك وضايقتك.. بس والله ما هو قصدي.
+        أبيكِ تقرين هالكلمتين على مهلك قبل أي شيء.
+      </p>
+      <button class="btn btn-primary" onclick="goToStep(2)">افتحي الرسالة</button>
+    </section>
+
+    <!-- المحطة 2: كلامك الصريح -->
+    <section class="step" id="step2">
+      <div class="badge">من قلبي لكِ</div>
+      <h2>اسمعيني يا عيوني..</h2>
+      <div class="message-box">
+        <p>
+          أبرار يا قلبي، أنا أدري ممكن أكون زعّلتك وضايقتك، بس ما هو قصدي.
+          يا عيوني أنتِ عندي بالدنيا كلها، ولا أحب وقتي بدونك، ولا أقدر أشوفك زعلانة.
+        </p>
+        <p>
+          وممكن تقولي "ما زعلت"، بس أنا أدري إنك زعلانة وأنا ما أقصد، وإن شاء الله ما عاد بزعّلك، بحاول أنتبه لتصرفاتي معك.
+        </p>
+        <p>
+          وترا أنتِ شيء كبيييير عندي، وما في بقلبي غيرك، وأنا ما أشوف غيرك يا أبرار.
+          أنا أحبك، والله أحبك، صح تصرفاتي مرات تكون زفت بس اعذريني وحقك عليّ 🤍
+        </p>
+      </div>
+      <button class="btn btn-primary" onclick="goToStep(3)">كمّلي للآخر</button>
+    </section>
+
+    <!-- المحطة 3: سؤال المصالحة -->
+    <section class="step" id="step3">
+      <div class="badge">لحظة الحقيقة</div>
+      <h2>سامحتيني يا أبرار؟ 🤍</h2>
+      <p class="intro-text">اوعدك أحاول أكون أحسن وأنتبه لتصرفاتي دايمًا.</p>
+
+      <div class="actions-area" id="actionsArea">
+        <button class="btn btn-yes" id="yesBtn" onclick="forgiveMe()">أيوه سامحتك 🤍</button>
+        <button class="btn btn-no" id="noBtn" onmouseover="moveNoButton()" ontouchstart="moveNoButton()">لسا زعلانة</button>
+      </div>
+    </section>
+
+    <!-- المحطة 4: رسم القلب وانفجاره -->
+    <section class="step" id="step4">
+      <div class="finale-stage">
+        <canvas id="finaleCanvas"></canvas>
+        <div class="finale-reveal" id="finaleReveal">
+          <div class="abrar-title">ABRAR</div>
+          <div class="iloveyou-sub">I love you 🤍</div>
+        </div>
+      </div>
+      <p class="final-note" id="finalNote">
+        أنتِ عندي بالدنيا كلها.. وما في بقلبي غيرك يا أبرار 🤍
+      </p>
+      <button class="btn btn-ghost" onclick="restartExperience()">إعادة من البداية</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
